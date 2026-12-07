@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: https://images.unsplash.com; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ремонт телефонов Реммобайл, Бишкек</title>
+<meta name="description" content="Реммобайл — ремонт телефонов в ТЦ ГУМ Чынар, 1 этаж, бутик A39. Бесплатная диагностика, замена дисплея, аккумулятора и задней крышки, восстановление с сохранением данных. Каждый день 10:00–22:00.">
+<meta property="og:title" content="Реммобайл — ремонт телефонов в ГУМ Чынар, Бишкек">
+<meta property="og:description" content="Бесплатная диагностика, замена дисплея, аккумулятора и задней крышки. 1 этаж, бутик A39. Каждый день 10:00–22:00.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1639776739297-f7e1f21526f4?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2346FF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232346FF'/%3E%3Crect x='20' y='10' width='24' height='44' rx='6' fill='none' stroke='%23C8FF2E' stroke-width='4'/%3E%3Cpath d='M34 22l-6 10h8l-6 10' fill='none' stroke='%23fff' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  --blue:#2346FF;
+  --blue-d:#1632D6;
+  --lime:#C8FF2E;
+  --lime-d:#B4EE14;
+  --ink:#0A0F1F;
+  --ink-2:#1A2138;
+  --muted:#4A5168;
+  --bg:#EEF1F8;
+  --card:#FFFFFF;
+  --line:#DCE1EE;
+  --r:28px;
+  --r-s:18px;
+  --spring:cubic-bezier(.34,1.56,.64,1);
+  --shadow:0 1px 2px rgba(10,15,31,.04),0 10px 30px -12px rgba(10,15,31,.14);
+  --fd:"Unbounded",system-ui,sans-serif;
+  --fb:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fb);font-size:17px;line-height:1.55;color:var(--ink);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);line-height:1.08;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(26px,5.6vw,46px);font-weight:700}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding:0 16px}
+@media(min-width:700px){.wrap{padding:0 28px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{scroll-margin-top:84px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--fb);text-decoration:none;border:0;cursor:pointer;transition:transform .45s var(--spring),background .25s,box-shadow .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 12px 24px -10px rgba(35,70,255,.6)}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:var(--lime-d)}
+.btn-ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-ink{background:var(--ink);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;padding:10px 0;transition:padding .3s}
+.hdr-in{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:22px;padding:8px 8px 8px 12px;box-shadow:var(--shadow)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-height:44px}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{font:700 17px/1 var(--fd);letter-spacing:-.02em}
+.logo small{display:block;font:500 12px/1.2 var(--fb);color:var(--muted);margin-top:3px}
+.nav{display:none;gap:4px}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;font-weight:500;font-size:15px;color:var(--ink-2);transition:background .2s}
+.nav a:hover{background:var(--bg)}
+.hdr .btn{min-height:46px;padding:0 18px;font-size:15px}
+.hdr .btn-cta{display:none}
+.burger{width:46px;height:46px;border-radius:14px;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--spring)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.menu-open .burger span{background:transparent}
+.menu-open .burger span::before{transform:translateY(6px) rotate(45deg)}
+.menu-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
+.mnav{display:none;margin-top:8px;background:#fff;border-radius:22px;padding:10px;box-shadow:var(--shadow)}
+.menu-open .mnav{display:grid;gap:4px;animation:pop .35s var(--spring)}
+.mnav a{display:flex;align-items:center;min-height:50px;padding:0 16px;border-radius:14px;text-decoration:none;font-weight:600}
+.mnav a:hover{background:var(--bg)}
+.mnav .btn{margin-top:6px;width:100%}
+@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.98)}to{opacity:1;transform:none}}
+@media(min-width:1000px){.nav{display:flex}.burger{display:none}.hdr .btn-cta{display:inline-flex}.mnav{display:none!important}}
+@media(min-width:560px){.hdr .btn-cta{display:inline-flex}}
+
+/* tiles */
+.tile{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .5s var(--spring),box-shadow .3s}
+.lift:hover{transform:translateY(-6px) rotate(-.3deg);box-shadow:0 2px 4px rgba(10,15,31,.05),0 24px 44px -18px rgba(10,15,31,.25)}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--fb);padding:9px 13px;border-radius:999px;background:var(--bg);color:var(--ink-2)}
+.tag-lime{background:var(--lime);color:var(--ink)}
+.tag-blue{background:var(--blue);color:#fff}
+.eyebrow{font:600 13px/1 var(--fb);letter-spacing:.08em;text-transform:uppercase;color:var(--blue);display:inline-flex;align-items:center;gap:8px;margin-bottom:14px}
+.eyebrow::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--lime);box-shadow:0 0 0 2px var(--blue)}
+.sec{padding:56px 0}
+@media(min-width:900px){.sec{padding:84px 0}}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:26px}
+.sec-head p{max-width:440px;color:var(--muted)}
+
+/* hero */
+.hero{padding:10px 0 20px}
+.hgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.t-main{padding:26px 20px 24px}
+.t-main h1{font-size:clamp(29px,7.6vw,60px);font-weight:800;margin:18px 0 16px}
+.t-main h1 .hl{background:var(--lime);border-radius:14px;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.t-main h1 .bl{color:var(--blue)}
+.lead{font-size:18px;color:var(--muted);max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ctas .btn{flex:1 1 200px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.rate{display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;background:var(--bg);font-weight:600;font-size:15px;min-height:44px}
+.stars{display:flex;gap:2px}
+.stars svg{width:16px;height:16px}
+.status{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:999px;background:var(--bg);font-weight:600;font-size:15px;min-height:44px}
+.dot{width:10px;height:10px;border-radius:50%;background:#9AA1B5;flex:none;position:relative}
+.status.open .dot{background:#17B26A}
+.status.open .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #17B26A;animation:ping 1.8s ease-out infinite}
+.status.closed .dot{background:#E5484D}
+@keyframes ping{from{opacity:.9;transform:scale(.6)}to{opacity:0;transform:scale(1.7)}}
+
+.t-phone{background:var(--blue);min-height:470px;display:grid;place-items:center;padding:30px 16px;color:#fff;isolation:isolate}
+.t-phone::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.35),transparent 62%);top:50%;left:50%;transform:translate(-50%,-50%);z-index:-1}
+.t-phone .grid-bg{position:absolute;inset:0;z-index:-1;opacity:.18;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%)}
+.stage{perspective:900px}
+.tilt{transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.phone{width:224px;height:452px;border-radius:44px;background:linear-gradient(145deg,#2A3150,#0A0F1F 60%);padding:9px;box-shadow:0 40px 60px -24px rgba(5,10,40,.7),inset 0 0 0 2px rgba(255,255,255,.14);animation:float 6s ease-in-out infinite;position:relative}
+.phone::before,.phone::after{content:"";position:absolute;right:-3px;width:3px;border-radius:0 3px 3px 0;background:#2A3150}
+.phone::before{top:110px;height:58px}
+.phone::after{top:180px;height:34px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+.scr{height:100%;border-radius:36px;background:linear-gradient(180deg,#F7F9FF,#E7ECFF);overflow:hidden;position:relative;color:var(--ink);padding:40px 14px 14px;display:flex;flex-direction:column;gap:10px}
+.island{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:76px;height:22px;border-radius:12px;background:#0A0F1F}
+.scr-top{display:flex;justify-content:space-between;align-items:center;font:600 11px/1 var(--fb);color:var(--muted)}
+.scr h4{margin:0;font:700 17px/1.1 var(--fd);letter-spacing:-.02em}
+.ring{width:92px;height:92px;margin:4px auto 0;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:9}
+.ring .bg{stroke:#D6DDF7}
+.ring .fg{stroke:var(--blue);stroke-linecap:round;stroke-dasharray:226;stroke-dashoffset:226;transition:stroke-dashoffset .6s ease}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:700 18px/1 var(--fd)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.checks li{display:flex;align-items:center;gap:8px;background:#fff;border-radius:12px;padding:7px 10px;font:600 12px/1.1 var(--fb);box-shadow:0 1px 2px rgba(10,15,31,.06)}
+.checks i{width:18px;height:18px;border-radius:6px;background:#E3E8F7;display:grid;place-items:center;flex:none;transition:background .3s,transform .4s var(--spring)}
+.checks i svg{width:12px;height:12px;opacity:0;transform:scale(.4);transition:opacity .2s,transform .4s var(--spring)}
+.checks li.ok i{background:var(--lime);transform:scale(1.08)}
+.checks li.ok i svg{opacity:1;transform:none}
+.free{margin-top:auto;background:var(--ink);color:#fff;border-radius:14px;padding:10px 12px;font:600 12px/1.25 var(--fb);display:flex;justify-content:space-between;align-items:center}
+.free span{color:var(--lime);font-family:var(--fd);font-size:12px;white-space:nowrap;margin-left:8px}
+.scan{position:absolute;left:0;right:0;height:60px;top:-60px;background:linear-gradient(180deg,transparent,rgba(35,70,255,.16),transparent);animation:scan 3.2s linear infinite;pointer-events:none}
+@keyframes scan{to{transform:translateY(560px)}}
+.bubble{position:absolute;z-index:2;font:600 13px/1.1 var(--fb);padding:10px 14px;border-radius:16px;box-shadow:0 16px 30px -14px rgba(0,0,0,.45);display:flex;align-items:center;gap:8px;animation:bob 5s ease-in-out infinite}
+.bubble svg{width:18px;height:18px;flex:none}
+.b1{background:var(--lime);color:var(--ink);top:28px;left:14px}
+.b2{background:#fff;color:var(--ink);bottom:30px;right:14px;animation-delay:-2.5s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+.t-loc{background:var(--lime);padding:22px 20px;display:flex;flex-direction:column;gap:14px}
+.t-loc .pin{width:48px;height:48px;border-radius:16px;background:var(--ink);color:var(--lime);display:grid;place-items:center}
+.t-loc .pin svg{width:26px;height:26px}
+.t-loc small{font-weight:600;font-size:14px;color:var(--ink-2);display:block}
+.t-loc strong{display:block;font:800 clamp(24px,5.6vw,34px)/1.05 var(--fd);letter-spacing:-.02em;margin-top:6px}
+.t-loc .way{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:600;font-size:14px}
+.t-loc .way span{background:rgba(10,15,31,.08);padding:7px 11px;border-radius:999px}
+.t-loc .way svg{width:14px;height:14px}
+@media(max-width:999px){.t-phone{padding:80px 16px 84px}.b1{top:22px}.b2{bottom:24px}}
+.t-photo{min-height:220px}
+.t-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.t-photo .tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92)}
+@media(min-width:700px){
+  .hgrid{grid-template-columns:repeat(2,1fr)}
+  .t-main{grid-column:1/-1;padding:40px 36px}
+  .t-phone{grid-column:1/-1}
+}
+@media(min-width:1000px){
+  .hgrid{grid-template-columns:repeat(12,1fr);grid-template-rows:auto auto}
+  .t-main{grid-column:1/8;grid-row:1;padding:44px 44px 40px}
+  .t-phone{grid-column:8/13;grid-row:1/3;min-height:0}
+  .t-loc{grid-column:1/5;grid-row:2}
+  .t-photo{grid-column:5/8;grid-row:2}
+  .phone{width:250px;height:504px}
+  .b1{left:22px;top:34px}.b2{right:22px;bottom:40px}
+}
+/* hero entrance */
+.js .h-in{opacity:0;transform:translateY(26px) scale(.98)}
+.loaded .h-in{opacity:1;transform:none;transition:opacity .7s ease,transform .9s var(--spring)}
+.loaded .h-in:nth-child(2){transition-delay:.12s}
+.loaded .h-in:nth-child(3){transition-delay:.24s}
+.loaded .h-in:nth-child(4){transition-delay:.32s}
+
+/* marquee */
+.mq-wrap{overflow:hidden;padding:14px 0 18px;margin-top:-6px}
+.mq{background:var(--ink);color:#fff;overflow:hidden;padding:16px 0;margin-top:8px;transform:rotate(-1.2deg);width:104%;margin-left:-2%}
+.mq-track{display:flex;width:max-content;animation:mq 32s linear infinite}
+.mq-track span{display:flex;align-items:center;gap:22px;padding-right:22px;font:600 clamp(16px,2.6vw,22px)/1 var(--fd);white-space:nowrap}
+.mq-track i{width:14px;height:14px;border-radius:4px;background:var(--lime);transform:rotate(45deg);flex:none}
+.mq-track em{font-style:normal;color:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* services */
+.sgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.svc{display:flex;flex-direction:column}
+.svc .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.svc:hover .ph img{transform:scale(1.06)}
+.svc .num{position:absolute;top:14px;left:14px;font:700 13px/1 var(--fd);background:#fff;color:var(--ink);padding:9px 11px;border-radius:12px}
+.svc .ph .tag{position:absolute;top:14px;right:14px}
+.svc .bd{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.svc .bd p{color:var(--muted);font-size:16px}
+.svc .bd .btn{margin-top:auto;align-self:flex-start;min-height:48px;padding:0 20px;font-size:15px}
+.svc.dark{background:var(--ink);color:#fff}
+.svc.dark .bd p{color:#C3C9DB}
+.svc.blue{background:var(--blue);color:#fff}
+.svc.blue .bd p{color:#DCE3FF}
+.prog{background:var(--lime);padding:24px 22px;display:flex;flex-direction:column;gap:12px}
+.prog .ico{width:54px;height:54px;border-radius:18px;background:var(--ink);color:var(--lime);display:grid;place-items:center}
+.prog .ico svg{width:28px;height:28px}
+.prog p{color:var(--ink-2)}
+.prog .term{margin-top:auto;background:var(--ink);color:#E8ECF7;border-radius:16px;padding:14px;font:500 13px/1.6 ui-monospace,Consolas,monospace}
+.prog .term b{color:var(--lime);font-weight:500}
+@media(min-width:640px){.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){
+  .sgrid{grid-template-columns:repeat(3,1fr)}
+  .svc.wide{grid-column:span 2;flex-direction:row}
+  .svc.wide .ph{aspect-ratio:auto;flex:1.15}
+  .svc.wide .bd{flex:1;padding:30px}
+  .svc.wide h3{font-size:24px}
+}
+
+/* why */
+.wgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.about{display:flex;flex-direction:column}
+.about .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.about .ph img{width:100%;height:100%;object-fit:cover}
+.about .bd{padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.about .bd p{color:var(--muted)}
+.about .facts{display:flex;flex-wrap:wrap;gap:8px}
+.adv{padding:22px;display:flex;flex-direction:column;gap:12px}
+.adv .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--bg);color:var(--blue)}
+.adv .ico svg{width:28px;height:28px}
+.adv p{color:var(--muted);font-size:16px}
+.adv.blue{background:var(--blue);color:#fff}
+.adv.blue .ico{background:rgba(255,255,255,.14);color:var(--lime)}
+.adv.blue p{color:#DCE3FF}
+.adv.ink{background:var(--ink);color:#fff}
+.adv.ink .ico{background:rgba(255,255,255,.1);color:var(--lime)}
+.adv.ink p{color:#C3C9DB}
+.draw path,.draw circle,.draw rect,.draw polyline{stroke-dasharray:120;stroke-dashoffset:0}
+.js .rv .draw path,.js .rv .draw circle,.js .rv .draw rect,.js .rv .draw polyline{stroke-dashoffset:120}
+.js .rv.in .draw path,.js .rv.in .draw circle,.js .rv.in .draw rect,.js .rv.in .draw polyline{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease .25s}
+@media(min-width:640px){.wgrid{grid-template-columns:repeat(2,1fr)}.about{grid-column:1/-1}}
+@media(min-width:1000px){
+  .wgrid{grid-template-columns:repeat(4,1fr)}
+  .about{grid-column:1/3;grid-row:1/3}
+  .about .ph{aspect-ratio:auto;flex:1;min-height:260px}
+}
+
+/* numbers */
+.nums{background:var(--blue);color:#fff;border-radius:var(--r);padding:30px 22px;display:grid;grid-template-columns:repeat(2,1fr);gap:26px 16px;position:relative;overflow:hidden}
+.nums::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:40px solid rgba(200,255,46,.18)}
+.num-i b{display:block;font:800 clamp(38px,8vw,64px)/1 var(--fd);color:var(--lime);letter-spacing:-.03em}
+.num-i span{display:block;margin-top:8px;font-size:15px;color:#E3E8FF;max-width:200px}
+@media(min-width:900px){.nums{grid-template-columns:repeat(4,1fr);padding:44px 48px}}
+
+/* steps */
+.steps{display:grid;gap:12px;grid-template-columns:1fr;counter-reset:s}
+.step{padding:24px 22px;display:flex;flex-direction:column;gap:12px}
+.step .n{width:58px;height:58px;border-radius:18px;background:var(--lime);display:grid;place-items:center;font:800 24px/1 var(--fd)}
+.step:nth-child(2) .n{background:var(--blue);color:#fff}
+.step:nth-child(3) .n{background:var(--ink);color:var(--lime)}
+.step p{color:var(--muted)}
+.bar{height:6px;border-radius:6px;background:var(--bg);overflow:hidden;margin-top:auto}
+.bar i{display:block;height:100%;width:0;background:var(--blue);border-radius:6px;transition:width 1.2s cubic-bezier(.2,.8,.2,1) .3s}
+.step.in .bar i{width:var(--w)}
+.no-js-w .bar i{width:var(--w)}
+@media(min-width:800px){.steps{grid-template-columns:repeat(3,1fr)}}
+
+/* pain map: "где болит у телефона" */
+.pgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.p-stage{background:var(--blue);color:#fff;padding:18px 14px 20px;display:flex;flex-direction:column;align-items:center;gap:14px;isolation:isolate}
+.p-stage::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.3),transparent 62%);top:52%;left:50%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none}
+.p-stage .grid-bg{position:absolute;inset:0;z-index:-1;opacity:.18;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:32px 32px;mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);pointer-events:none}
+.p-stage :focus-visible{outline-color:var(--lime)}
+.seg{display:inline-flex;padding:4px;gap:4px;border-radius:999px;background:rgba(255,255,255,.14);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.seg button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 15px/1 var(--fb);cursor:pointer;transition:background .25s,color .25s,transform .45s var(--spring)}
+.seg button svg{width:18px;height:18px;flex:none}
+.seg button:active{transform:scale(.96)}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.p-phone{position:relative;width:min(100%,290px);aspect-ratio:320/520;perspective:1100px;margin:6px auto 2px}
+.p-card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.34,1.3,.64,1)}
+.p-card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.face.b{transform:rotateY(180deg)}
+.p-card:not(.flip) .face.b,.p-card.flip .face.f{pointer-events:none}
+.face svg{display:block;width:100%;height:100%;overflow:visible}
+.face [data-hit]{cursor:pointer}
+.hl{opacity:0;pointer-events:none;transform-box:fill-box;transform-origin:center;transition:opacity .3s}
+.hl.on{opacity:1;animation:hlIn .7s var(--spring),hlBreath 2.4s ease-in-out .7s infinite}
+@keyframes hlIn{from{transform:scale(.9)}to{transform:none}}
+@keyframes hlBreath{0%,100%{opacity:1}50%{opacity:.6}}
+.hs{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;display:grid;place-items:center;-webkit-tap-highlight-color:transparent;z-index:1}
+.hs::before{content:"";position:absolute;inset:9px;border-radius:50%;border:2px solid #fff;animation:ping 2.2s ease-out infinite;pointer-events:none}
+.hs i{position:relative;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;box-shadow:0 0 0 3px var(--blue),0 8px 16px -6px rgba(5,10,40,.7);transition:background .25s,color .25s}
+.hs i svg{width:14px;height:14px;transition:transform .45s var(--spring)}
+.hs.on::before{border-color:var(--lime)}
+.hs.on i{background:var(--lime);color:var(--ink);box-shadow:0 0 0 3px var(--ink),0 8px 16px -6px rgba(5,10,40,.7)}
+.hs.on i svg{transform:rotate(45deg)}
+.hs.pop i{animation:hsPop .65s var(--spring)}
+@keyframes hsPop{0%{transform:scale(.45)}100%{transform:scale(1)}}
+.hs::after{content:attr(data-l);position:absolute;left:50%;bottom:100%;transform:translate(-50%,6px);opacity:0;background:var(--ink);color:#fff;font:600 12px/1 var(--fb);padding:7px 10px;border-radius:10px;white-space:nowrap;pointer-events:none;transition:opacity .2s,transform .35s var(--spring)}
+@media(hover:hover){.hs:hover::after{opacity:1;transform:translate(-50%,-2px)}}
+.p-hint{font-weight:600;font-size:14px;line-height:1.4;color:#DCE3FF;text-align:center;max-width:300px}
+.p-hint svg{display:inline-block;width:18px;height:18px;vertical-align:-4px;margin-right:6px;color:var(--lime)}
+
+.p-info{padding:22px 20px;display:flex;flex-direction:column;gap:14px;min-height:330px}
+.p-info.swap .pi-body{animation:piIn .55s var(--spring)}
+@keyframes piIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.pi-body{display:flex;flex-direction:column;gap:14px;flex:1}
+.pi-top{display:flex;align-items:center;gap:14px}
+.pi-ico{width:56px;height:56px;flex:none;border-radius:18px;background:var(--ink);color:var(--lime);display:grid;place-items:center}
+.pi-ico svg{width:28px;height:28px}
+.pi-top small{display:block;font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:5px}
+.pi-top h3{font-size:clamp(20px,4.6vw,24px)}
+.pi-lead{color:var(--muted)}
+.pi-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.pi-list li{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-radius:14px;background:var(--bg);font-weight:500;font-size:16px;line-height:1.4}
+.pi-list li::before{content:"";width:10px;height:10px;margin-top:6px;flex:none;border-radius:3px;background:var(--lime);box-shadow:0 0 0 2px var(--blue)}
+.pi-tip{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:15px}
+.pi-tip svg{width:20px;height:20px;flex:none;color:var(--blue);margin-top:1px}
+.pi-svc{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:auto;padding-top:14px;border-top:1.5px dashed var(--line);font-weight:600;font-size:14px;color:var(--muted)}
+.pi-steps{list-style:none;margin:auto 0 0;padding:0;display:grid;gap:8px;counter-reset:ps}
+.pi-steps li{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px}
+.pi-steps li::before{counter-increment:ps;content:counter(ps);width:32px;height:32px;flex:none;border-radius:10px;background:var(--bg);color:var(--blue);display:grid;place-items:center;font:700 14px/1 var(--fd)}
+
+.p-sum{background:var(--lime);padding:22px 20px;display:flex;flex-direction:column;gap:14px}
+.ps-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ps-head h3{font-size:20px}
+.ps-count{font:700 14px/1 var(--fd);background:var(--ink);color:var(--lime);padding:9px 12px;border-radius:12px;white-space:nowrap}
+.pchips{display:flex;flex-wrap:wrap;gap:8px}
+.pc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 15px 0 11px;border:0;border-radius:999px;background:rgba(255,255,255,.7);color:var(--ink);font:600 15px/1.1 var(--fb);cursor:pointer;transition:transform .45s var(--spring),background .2s,color .2s}
+.pc svg{width:20px;height:20px;flex:none}
+.pc:hover{transform:translateY(-2px);background:#fff}
+.pc[aria-pressed="true"]{background:var(--ink);color:#fff}
+.pc[aria-pressed="true"] svg{color:var(--lime)}
+.pc.pop{animation:pcPop .55s var(--spring)}
+@keyframes pcPop{0%{transform:scale(.88)}100%{transform:scale(1)}}
+.p-act{display:flex;flex-wrap:wrap;gap:10px}
+.p-act .btn{flex:1 1 210px;min-height:52px;line-height:1.2;text-align:center}
+.p-act .btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.p-note{font-size:14px;color:var(--ink-2)}
+@media(min-width:640px){.p-info,.p-sum{padding:28px}}
+@media(min-width:900px){
+  .pgrid{grid-template-columns:5fr 7fr;grid-template-rows:1fr auto}
+  .p-stage{grid-row:1/3;justify-content:center;padding:26px 20px}
+  .p-phone{width:min(100%,310px)}
+}
+
+/* booking */
+.bgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.b-side{background:var(--ink);color:#fff;padding:28px 22px;display:flex;flex-direction:column;gap:16px}
+.b-side h2{color:#fff}
+.b-side p{color:#C3C9DB}
+.b-side ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.b-side li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.b-side li svg{width:22px;height:22px;flex:none;color:var(--lime);margin-top:2px}
+.b-side .btn{align-self:flex-start;margin-top:auto}
+.form{padding:24px 20px}
+.form h3{font-size:22px;margin-bottom:4px}
+.form .sub{color:var(--muted);margin-bottom:20px;font-size:16px}
+.fgrid{display:grid;gap:14px;grid-template-columns:1fr}
+.fld{display:flex;flex-direction:column;gap:7px}
+.fld label{font-weight:600;font-size:15px}
+.fld input,.fld select,.fld textarea{width:100%;min-height:54px;padding:14px 16px;border-radius:16px;border:1.5px solid var(--line);background:#F8F9FD;font:500 16px/1.3 var(--fb);color:var(--ink);transition:border-color .2s,box-shadow .2s,background .2s;-webkit-appearance:none;appearance:none}
+.fld select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A0F1F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:20px;padding-right:44px}
+.fld textarea{min-height:110px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(35,70,255,.14)}
+.fld.flash select{animation:flash 1s ease}
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(200,255,46,0)}30%{box-shadow:0 0 0 6px var(--lime)}}
+.form .btn{width:100%;margin-top:6px;min-height:58px;font-size:17px;line-height:1.2;padding:8px 18px;text-align:center}
+@media(max-width:420px){.form .btn{font-size:15.5px;padding:8px 14px}}
+.form .note{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
+@media(min-width:640px){.fgrid{grid-template-columns:1fr 1fr}.fld.full{grid-column:1/-1}.form{padding:34px}}
+@media(min-width:1000px){.bgrid{grid-template-columns:5fr 7fr}.b-side{padding:40px}}
+
+/* faq */
+.fgrid2{display:grid;gap:12px;grid-template-columns:1fr}
+.faq details{background:#fff;border-radius:var(--r-s);box-shadow:var(--shadow);overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;min-height:60px;font-weight:600;font-size:17px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:34px;height:34px;flex:none;border-radius:12px;background:var(--bg);display:grid;place-items:center;transition:transform .45s var(--spring),background .2s}
+.faq summary i svg{width:16px;height:16px}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--lime)}
+.faq details p{padding:0 20px 20px;color:var(--muted)}
+@media(min-width:900px){.fgrid2{grid-template-columns:4fr 8fr;align-items:start}}
+
+/* contacts */
+.cgrid{display:grid;gap:12px;grid-template-columns:1fr}
+.c-find{background:var(--lime);padding:26px 22px;display:flex;flex-direction:column;gap:16px}
+.c-find h3{font-size:22px}
+.route{list-style:none;margin:0;padding:0;display:grid;gap:10px;position:relative}
+.route li{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.6);border-radius:16px;padding:12px 14px;font-weight:600}
+.route li b{width:38px;height:38px;flex:none;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font:700 15px/1 var(--fd)}
+.route li small{display:block;font-weight:500;color:var(--ink-2);font-size:14px}
+.route li.goal{background:var(--ink);color:#fff}
+.route li.goal b{background:var(--lime);color:var(--ink)}
+.route li.goal small{color:#C3C9DB}
+.c-info{padding:24px 22px;display:flex;flex-direction:column;gap:14px}
+.c-row{display:flex;gap:14px;align-items:flex-start;text-decoration:none;min-height:44px}
+.c-row .ci{width:44px;height:44px;flex:none;border-radius:14px;background:var(--bg);color:var(--blue);display:grid;place-items:center}
+.c-row .ci svg{width:22px;height:22px}
+.c-row small{display:block;color:var(--muted);font-size:14px}
+.c-row span{font-weight:600}
+a.c-row:hover span{color:var(--blue)}
+.hours{padding:24px 22px}
+.hours h3{margin-bottom:12px}
+.hours table{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:9px 10px}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{background:var(--blue);color:#fff}
+.hours tr.today td:first-child{border-radius:12px 0 0 12px}
+.hours tr.today td:last-child{border-radius:0 12px 12px 0}
+.map{min-height:320px;padding:0}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#DDE3F0}
+.map .btn{position:absolute;left:14px;bottom:14px;z-index:2}
+@media(min-width:700px){.cgrid{grid-template-columns:1fr 1fr}.map{grid-column:1/-1}}
+@media(min-width:1100px){.cgrid{grid-template-columns:repeat(3,1fr)}.map{grid-column:1/-1;min-height:400px}}
+
+/* footer */
+.ftr{background:var(--ink);color:#C3C9DB;padding:44px 0 100px;margin-top:40px;border-radius:var(--r) var(--r) 0 0}
+.ftr .wrap{display:grid;gap:26px}
+.ftr .logo b{color:#fff}
+.ftr .logo small{color:#9AA3BC}
+.ftr a{text-decoration:none}
+.ftr a:hover{color:var(--lime)}
+.f-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+.f-links a{min-height:44px;display:inline-flex;align-items:center}
+.f-bot{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.f-bot b{color:var(--lime)}
+@media(min-width:900px){.ftr .wrap{grid-template-columns:1.2fr 1fr 1fr}.f-bot{grid-column:1/-1}.ftr{padding-bottom:44px}}
+
+/* wa float */
+.waf{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:20px;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(10,15,31,.5);transition:transform .45s var(--spring),opacity .3s}
+.waf svg{width:32px;height:32px}
+.waf:hover{transform:translateY(-4px) rotate(-6deg)}
+.waf.hide{opacity:0;transform:scale(.6) translateY(20px);pointer-events:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px) scale(.98)}
+.js .rv.in{opacity:1;transform:none;transition:opacity .6s ease,transform .8s var(--spring)}
+.js .rv.in.lift:hover{transform:translateY(-6px) rotate(-.3deg)}
+
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv,.js .h-in{opacity:1!important;transform:none!important}
+  .js .rv .draw *{stroke-dashoffset:0!important}
+  .bar i{width:var(--w)!important}
+  .mq-track{transform:none}
+  .hl.on{opacity:1!important}
+}
+</style>
+<link rel="canonical" href="https://yusuf4ikkk.github.io/demo-remmobile/">
+<meta property="og:url" content="https://yusuf4ikkk.github.io/demo-remmobile/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Реммобайл">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="KG-GB"><meta name="geo.placename" content="Бишкек"><meta name="geo.position" content="42.874754;74.614381"><meta name="ICBM" content="42.874754, 74.614381">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ElectronicsStore","name":"Реммобайл","url":"https://yusuf4ikkk.github.io/demo-remmobile/","description":"Реммобайл — ремонт телефонов в ТЦ ГУМ Чынар, 1 этаж, бутик A39. Бесплатная диагностика, замена дисплея, аккумулятора и задней крышки, восстановление с сохранением данных. Каждый день 10:00–22:00.","image":"https://images.unsplash.com/photo-1639776739297-f7e1f21526f4?auto=format&fit=crop&w=1200&h=630&q=75","telephone":"+996707500500","address":{"@type":"PostalAddress","streetAddress":"просп. Чуй, 302 (ТЦ ГУМ Чынар, 1 этаж, бутик A39)","addressLocality":"Бишкек","addressCountry":"KG"},"geo":{"@type":"GeoCoordinates","latitude":42.874754,"longitude":74.614381},"hasMap":"https://www.google.com/maps/search/?api=1&query=42.874754,74.614381","areaServed":"Бишкек","sameAs":["https://www.instagram.com/remmobile.kg/"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","ratingCount":"233","bestRating":"5"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"22:00"}]}</script>
+</head>
+<body>
+
+
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <div class="hdr-in">
+      <a href="#top" class="logo" aria-label="Реммобайл — на главную">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2346FF"/><rect x="20" y="10" width="24" height="44" rx="7" fill="none" stroke="#C8FF2E" stroke-width="4"/><path d="M34 21l-6 11h8l-6 11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>Реммобайл</b><small>ГУМ Чынар · бутик A39</small></span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#why">Почему мы</a>
+        <a href="#how">Как это работает</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Как найти</a>
+      </nav>
+      <a href="#booking" class="btn btn-blue btn-cta">Заявка на ремонт</a>
+      <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><span></span></button>
+    </div>
+    <nav class="mnav" id="mnav" aria-label="Мобильное меню">
+      <a href="#services">Услуги</a>
+      <a href="#why">Почему мы</a>
+      <a href="#how">Как это работает</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Как найти</a>
+      <a href="#booking" class="btn btn-blue">Оставить заявку на ремонт</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="hgrid">
+      <div class="tile t-main h-in">
+        <span class="tag tag-blue">Ремонт телефонов в ТЦ ГУМ Чынар</span>
+        <h1>Разбили экран? <span class="bl">Починим</span> в&nbsp;<span class="hl">бутике A39</span></h1>
+        <p class="lead">Бесплатная диагностика, замена дисплея, аккумулятора и задней крышки. Восстанавливаем телефоны с&nbsp;сохранением данных. Мы на 1 этаже ГУМ Чынар — заходите без лишних поисков.</p>
+        <div class="ctas">
+          <a href="#booking" class="btn btn-blue" data-go="booking">Оставить заявку
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="https://wa.me/996707500500?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0." target="_blank" rel="noopener" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.93-4.66-4.11-.13-.18-1.11-1.48-1.11-2.82s.7-2 .95-2.27c.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.65-.17 1.33z"/></svg>
+            Написать в WhatsApp</a>
+        </div>
+        <div class="chips">
+          <span class="rate">
+            <span class="stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>
+              <svg viewBox="0 0 24 24" fill="#FFB800"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.2l-5.9 3.3 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>
+            </span>
+            4,8 · 233 оценки в 2GIS
+          </span>
+          <span class="status" id="status"><span class="dot"></span><span id="statusTxt">Каждый день 10:00–22:00</span></span>
+        </div>
+      </div>
+
+      <div class="tile t-phone h-in" aria-label="Иллюстрация: бесплатная диагностика телефона">
+        <div class="grid-bg"></div>
+        <span class="bubble b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Диагностика — бесплатно</span>
+        <span class="bubble b2"><svg viewBox="0 0 24 24" fill="none" stroke="#2346FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Данные сохраняем</span>
+        <div class="stage">
+          <div class="tilt" id="tilt">
+            <div class="phone" aria-hidden="true">
+              <div class="scr">
+                <div class="island"></div>
+                <div class="scan"></div>
+                <div class="scr-top"><span>Реммобайл</span><span>A39</span></div>
+                <h4>Диагностика</h4>
+                <div class="ring"><svg viewBox="0 0 84 84"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" id="ringFg" cx="42" cy="42" r="36"/></svg><b id="ringTxt">0%</b></div>
+                <ul class="checks" id="checks">
+                  <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#0A0F1F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Дисплей и тачскрин</li>
+                  <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#0A0F1F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Аккумулятор</li>
+                  <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#0A0F1F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Корпус и крышка</li>
+                  <li><i><svg viewBox="0 0 24 24" fill="none" stroke="#0A0F1F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></i>Прошивка</li>
+                </ul>
+                <div class="free">Стоимость проверки <span>0 сом</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#contacts" class="tile t-loc lift h-in" style="text-decoration:none">
+        <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
+        <span><small>Где нас найти</small><strong>Бутик A39</strong></span>
+        <span class="way">
+          <span>ТЦ ГУМ Чынар</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          <span>1 этаж</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+          <span>A39</span>
+        </span>
+      </a>
+
+      <div class="tile t-photo lift h-in">
+        <img src="https://images.unsplash.com/photo-1639776739297-f7e1f21526f4?auto=format&fit=crop&w=900&h=700&q=75" width="900" height="700" alt="Мастер в перчатках разбирает смартфон и работает с платой">
+        <span class="tag"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2346FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>Ремонт на месте, в бутике</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mq-wrap" aria-hidden="true"><div class="mq">
+    <div class="mq-track">
+      <span>Бесплатная диагностика <i></i> Замена дисплея <i></i> Замена аккумулятора <i></i> Задняя крышка <i></i> <em>Сохраняем данные</em> <i></i> Настройка и прошивка <i></i> Телефоны и аксессуары <i></i></span>
+      <span>Бесплатная диагностика <i></i> Замена дисплея <i></i> Замена аккумулятора <i></i> Задняя крышка <i></i> <em>Сохраняем данные</em> <i></i> Настройка и прошивка <i></i> Телефоны и аксессуары <i></i></span>
+    </div>
+  </div></div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Услуги</span><h2>Что чиним и&nbsp;что меняем</h2></div>
+      <p>Нажмите «Выбрать» — услуга сама подставится в&nbsp;заявку. Стоимость и сроки мастер назовёт после бесплатной диагностики.</p>
+    </div>
+    <div class="sgrid">
+      <article class="tile svc wide blue lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1639776738932-956082f0b704?auto=format&fit=crop&w=900&h=640&q=75" width="900" height="640" loading="lazy" alt="Мастер в перчатках вскрывает смартфон для проверки"><span class="num">01</span><span class="tag tag-lime">Бесплатно</span></div>
+        <div class="bd">
+          <h3>Бесплатная диагностика</h3>
+          <p>Телефон упал, греется, не заряжается или просто «глючит»? Принесите его в&nbsp;бутик — мастер проверит и честно скажет, что нужно сделать.</p>
+          <button class="btn btn-lime" type="button" data-svc="Бесплатная диагностика">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile svc lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1746006084492-24a8fd02710a?auto=format&fit=crop&w=700&h=440&q=75" width="700" height="440" loading="lazy" alt="Смартфон с разбитым экраном на синем фоне"><span class="num">02</span></div>
+        <div class="bd">
+          <h3>Замена дисплея</h3>
+          <p>Трещины, полосы, чёрный экран или не работает сенсор — меняем дисплей, и&nbsp;телефоном снова приятно пользоваться.</p>
+          <button class="btn btn-blue" type="button" data-svc="Замена дисплея">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile svc lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1536692192939-f1547f1cde39?auto=format&fit=crop&w=700&h=440&q=75" width="700" height="440" loading="lazy" alt="Смартфон в руке с иконкой разряженной батареи на экране"><span class="num">03</span></div>
+        <div class="bd">
+          <h3>Замена аккумулятора</h3>
+          <p>Садится к обеду, выключается на холоде или вздулся? Поставим новый аккумулятор — и&nbsp;заряда снова хватит на день.</p>
+          <button class="btn btn-blue" type="button" data-svc="Замена аккумулятора">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile svc lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1759588071781-2c3ba9128497?auto=format&fit=crop&w=700&h=440&q=75" width="700" height="440" loading="lazy" alt="Задняя панель серебристого смартфона с тремя камерами"><span class="num">04</span></div>
+        <div class="bd">
+          <h3>Замена задней крышки</h3>
+          <p>Разбитое стекло сзади — не только некрасиво, но и&nbsp;режет пальцы. Меняем крышку, и&nbsp;телефон снова выглядит аккуратно.</p>
+          <button class="btn btn-blue" type="button" data-svc="Замена задней крышки">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile svc dark lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1746005718004-1f992c399428?auto=format&fit=crop&w=700&h=440&q=75" width="700" height="440" loading="lazy" alt="Разобранный iPhone, плата, аккумулятор и инструменты на ремонтном коврике"><span class="num">05</span></div>
+        <div class="bd">
+          <h3>Восстановление с&nbsp;сохранением данных</h3>
+          <p>Телефон не включается, а&nbsp;в нём фото, контакты и переписки? Восстанавливаем устройство так, чтобы данные остались на месте.</p>
+          <button class="btn btn-lime" type="button" data-svc="Восстановление телефона с сохранением данных">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile svc wide lift rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1759975652551-cf4cdcf52973?auto=format&fit=crop&w=900&h=640&q=75" width="900" height="640" loading="lazy" alt="Смартфоны, коробки и аксессуары на столе"><span class="num">06</span></div>
+        <div class="bd">
+          <h3>Продажа телефонов и&nbsp;аксессуаров</h3>
+          <p>Пока чините старый — присмотрите новый. В бутике есть телефоны и аксессуары: чехлы, зарядки, защитные стёкла. Наличие быстро подскажем в&nbsp;WhatsApp.</p>
+          <button class="btn btn-ink" type="button" data-svc="Продажа телефонов и аксессуаров">Выбрать
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="tile prog lift rv">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="3"/><path d="M7 9l3 2.5L7 14M12.5 14H17M8 21h8"/></svg></span>
+        <h3>Программист на&nbsp;месте</h3>
+        <p>Настройка и прошивка телефона: перенос, обновление, «телефон завис на логотипе» — разберётся программист.</p>
+        <div class="term" aria-hidden="true"><b>&gt;</b> настройка … ок<br><b>&gt;</b> прошивка … ок<br><b>&gt;</b> телефон готов</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Почему Реммобайл</span><h2>Удобно, близко и&nbsp;без сюрпризов</h2></div>
+    </div>
+    <div class="wgrid">
+      <article class="tile about rv">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1539331586018-346b53b2aaa4?auto=format&fit=crop&w=1000&h=760&q=75" width="1000" height="760" loading="lazy" alt="Мастер отвёрткой разбирает смартфон с открытым корпусом"></div>
+        <div class="bd">
+          <h3 style="font-size:22px">О нас</h3>
+          <p>Реммобайл — сервис по ремонту телефонов на 1 этаже ТЦ ГУМ Чынар. Здесь проводят бесплатную диагностику, меняют дисплеи, аккумуляторы и задние крышки, восстанавливают телефоны с сохранением данных, а программист помогает с настройкой и прошивкой. Чаще всего к нам приносят iPhone — вплоть до 16 Pro Max.</p>
+          <div class="facts">
+            <span class="tag tag-lime">4,8 в 2GIS</span>
+            <span class="tag">138K подписчиков в Instagram</span>
+            <span class="tag">Без выходных</span>
+          </div>
+        </div>
+      </article>
+      <article class="tile adv blue lift rv">
+        <span class="ico draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11l2 2 4-4"/></svg></span>
+        <h3>Сначала диагностика — бесплатно</h3>
+        <p>Узнаёте, что с телефоном, ещё до того, как решите чинить.</p>
+      </article>
+      <article class="tile adv lift rv">
+        <span class="ico draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+        <h3>Бережём ваши данные</h3>
+        <p>Отдельная услуга — восстановление телефона с сохранением фото и контактов.</p>
+      </article>
+      <article class="tile adv lift rv">
+        <span class="ico draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span>
+        <h3>В центре, в&nbsp;ГУМ Чынар</h3>
+        <p>1 этаж, бутик A39. Можно совместить ремонт с покупками.</p>
+      </article>
+      <article class="tile adv ink lift rv">
+        <span class="ico draw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <h3>Каждый день до&nbsp;22:00</h3>
+        <p>Открыты с 10:00 без выходных — удобно заехать после работы.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-label="Реммобайл в цифрах">
+  <div class="wrap">
+    <div class="nums rv">
+      <div class="num-i"><b data-to="4.8" data-dec="1">0</b><span>средняя оценка в 2GIS</span></div>
+      <div class="num-i"><b data-to="233">0</b><span>оценки клиентов в 2GIS</span></div>
+      <div class="num-i"><b data-to="7" id="daysNum">0</b><span>дней в неделю открыты</span></div>
+      <div class="num-i"><b><span data-to="1" style="display:inline;margin:0;color:inherit;font:inherit">0</span> мин</b><span>чтобы оставить заявку</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Как это работает</span><h2>Три шага до&nbsp;рабочего телефона</h2></div>
+      <p>Без очередей по телефону: оставьте заявку, и вас будут ждать в бутике.</p>
+    </div>
+    <div class="steps">
+      <article class="tile step lift rv">
+        <span class="n">1</span>
+        <h3>Оставьте заявку</h3>
+        <p>Модель, что случилось и когда удобно прийти. Заявка уйдёт в&nbsp;WhatsApp — это минута.</p>
+        <div class="bar"><i style="--w:33%"></i></div>
+      </article>
+      <article class="tile step lift rv">
+        <span class="n">2</span>
+        <h3>Бесплатная диагностика</h3>
+        <p>Приходите в ГУМ Чынар, 1 этаж, бутик A39. Мастер проверит телефон и&nbsp;назовёт стоимость.</p>
+        <div class="bar"><i style="--w:66%"></i></div>
+      </article>
+      <article class="tile step lift rv">
+        <span class="n">3</span>
+        <h3>Ремонт и готово</h3>
+        <p>После вашего согласия мастер выполнит ремонт. Забираете телефон, который снова работает.</p>
+        <div class="bar"><i style="--w:100%"></i></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="pain" style="padding-top:0" aria-labelledby="pain-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Самодиагностика</span><h2 id="pain-h">Где болит у&nbsp;телефона?</h2></div>
+      <p>Нажмите на деталь — покажем, как она обычно «болит», и подскажем услугу. Можно отметить несколько, а потом одним нажатием перенести всё в&nbsp;заявку.</p>
+    </div>
+    <div class="pgrid">
+      <div class="tile p-stage rv">
+        <div class="grid-bg"></div>
+        <div class="seg" role="group" aria-label="Сторона телефона">
+          <button type="button" id="pFront" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4"/></svg>Спереди</button>
+          <button type="button" id="pBack" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><rect x="8.5" y="4.5" width="4.5" height="4.5" rx="1.5"/></svg>Сзади</button>
+        </div>
+        <div class="p-phone">
+          <p class="sr">Схема смартфона с отмечаемыми деталями. Те же детали можно выбрать кнопками в блоке «Отмечено».</p>
+          <div class="p-card" id="pCard">
+            <div class="face f">
+              <svg viewBox="0 0 320 520" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="pgBody" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A3150"/><stop offset=".6" stop-color="#0A0F1F"/></linearGradient>
+                  <linearGradient id="pgScr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F9FF"/><stop offset="1" stop-color="#E7ECFF"/></linearGradient>
+                </defs>
+                <g data-hit="btn" fill="#2A3150"><rect x="55" y="118" width="8" height="34" rx="3"/><rect x="55" y="160" width="8" height="34" rx="3"/><rect x="257" y="138" width="8" height="60" rx="3"/></g>
+                <rect x="60" y="20" width="200" height="480" rx="42" fill="url(#pgBody)"/>
+                <rect x="61" y="21" width="198" height="478" rx="41" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+                <g data-hit="screen">
+                  <rect x="69" y="29" width="182" height="462" rx="34" fill="url(#pgScr)"/>
+                  <rect x="88" y="45" width="24" height="7" rx="3.5" fill="#4A5168" opacity=".45"/>
+                  <rect x="206" y="45" width="24" height="7" rx="3.5" fill="#4A5168" opacity=".45"/>
+                  <rect x="88" y="78" width="98" height="13" rx="6.5" fill="#0A0F1F" opacity=".85"/>
+                  <rect x="88" y="99" width="62" height="8" rx="4" fill="#4A5168" opacity=".35"/>
+                  <rect x="86" y="122" width="148" height="96" rx="20" fill="#2346FF"/>
+                  <circle cx="126" cy="170" r="22" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="7"/>
+                  <circle cx="126" cy="170" r="22" fill="none" stroke="#C8FF2E" stroke-width="7" stroke-linecap="round" stroke-dasharray="100 139" transform="rotate(-90 126 170)"/>
+                  <rect x="160" y="154" width="56" height="9" rx="4.5" fill="#fff"/>
+                  <rect x="160" y="172" width="40" height="7" rx="3.5" fill="#fff" opacity=".55"/>
+                  <g fill="#fff" stroke="#DCE1EE" stroke-width="1.5"><rect x="90" y="236" width="28" height="28" rx="9"/><rect x="162" y="236" width="28" height="28" rx="9"/><rect x="126" y="278" width="28" height="28" rx="9"/><rect x="198" y="278" width="28" height="28" rx="9"/></g>
+                  <rect x="126" y="236" width="28" height="28" rx="9" fill="#C8FF2E"/>
+                  <rect x="198" y="236" width="28" height="28" rx="9" fill="#0A0F1F"/>
+                  <rect x="90" y="278" width="28" height="28" rx="9" fill="#2346FF"/>
+                  <rect x="86" y="328" width="148" height="34" rx="12" fill="#fff"/>
+                  <rect x="86" y="370" width="148" height="34" rx="12" fill="#fff"/>
+                  <rect x="98" y="341" width="70" height="8" rx="4" fill="#0A0F1F" opacity=".7"/>
+                  <rect x="98" y="383" width="54" height="8" rx="4" fill="#0A0F1F" opacity=".7"/>
+                  <circle cx="218" cy="345" r="6" fill="#2346FF"/><circle cx="218" cy="387" r="6" fill="#C8FF2E"/>
+                  <rect x="125" y="474" width="70" height="5" rx="2.5" fill="#0A0F1F" opacity=".7"/>
+                  <rect x="128" y="39" width="64" height="20" rx="10" fill="#0A0F1F"/>
+                </g>
+                <g data-hit="spk" fill="#3A4466"><rect x="136" y="22.5" width="48" height="4" rx="2"/><circle cx="104" cy="497" r="2.6"/><circle cx="114" cy="497" r="2.6"/><circle cx="124" cy="497" r="2.6"/><circle cx="196" cy="497" r="2.6"/><circle cx="206" cy="497" r="2.6"/><circle cx="216" cy="497" r="2.6"/></g>
+                <g data-hit="port"><rect x="138" y="493" width="44" height="10" rx="5" fill="#0A0F1F" stroke="#3A4466" stroke-width="2"/></g>
+                <g data-hit="water" fill="#fff" fill-opacity=".88">
+                  <path transform="translate(30 372) scale(1.25)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(46 410) scale(.7)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(22 418) scale(.5)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                </g>
+                <g class="hl" data-p="screen"><rect x="69" y="29" width="182" height="462" rx="34" fill="#C8FF2E" fill-opacity=".22" stroke="#C8FF2E" stroke-width="5"/><path d="M198 196L174 240L190 262L152 310M174 240L132 228L106 262M190 262L230 286M152 310L118 352" fill="none" stroke="#0A0F1F" stroke-opacity=".55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+                <g class="hl" data-p="spk" fill="#C8FF2E" fill-opacity=".25" stroke="#C8FF2E" stroke-width="3"><rect x="130" y="17" width="60" height="15" rx="7.5"/><rect x="96" y="490" width="36" height="14" rx="7"/><rect x="188" y="490" width="36" height="14" rx="7"/></g>
+                <g class="hl" data-p="port"><rect x="130" y="486" width="60" height="24" rx="12" fill="#C8FF2E" fill-opacity=".3" stroke="#C8FF2E" stroke-width="3"/></g>
+                <g class="hl" data-p="btn" fill="#C8FF2E"><rect x="53" y="116" width="10" height="38" rx="4"/><rect x="53" y="158" width="10" height="38" rx="4"/><rect x="257" y="136" width="10" height="64" rx="4"/></g>
+                <g class="hl" data-p="water" fill="#C8FF2E">
+                  <path transform="translate(30 372) scale(1.25)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(46 410) scale(.7)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(22 418) scale(.5)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                </g>
+              </svg>
+              <button type="button" class="hs" data-hs="spk" data-l="Динамик и микрофон" tabindex="-1" aria-hidden="true" style="left:50%;top:4.6%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="screen" data-l="Экран" tabindex="-1" aria-hidden="true" style="left:50%;top:57.7%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="port" data-l="Разъём зарядки" tabindex="-1" aria-hidden="true" style="left:50%;top:95.4%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="btn" data-l="Кнопки" tabindex="-1" aria-hidden="true" style="left:83%;top:32.3%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="water" data-l="Попала влага" tabindex="-1" aria-hidden="true" style="left:10.6%;top:74.6%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+            </div>
+            <div class="face b">
+              <svg viewBox="0 0 320 520" aria-hidden="true" focusable="false">
+                <defs>
+                  <linearGradient id="pgBack" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34406A"/><stop offset=".55" stop-color="#151B33"/><stop offset="1" stop-color="#0A0F1F"/></linearGradient>
+                </defs>
+                <g data-hit="btn" fill="#2A3150"><rect x="55" y="138" width="8" height="60" rx="3"/><rect x="257" y="118" width="8" height="34" rx="3"/><rect x="257" y="160" width="8" height="34" rx="3"/></g>
+                <rect x="60" y="20" width="200" height="480" rx="42" fill="url(#pgBack)"/>
+                <rect x="61" y="21" width="198" height="478" rx="41" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+                <path d="M200 21L259 80V140L140 21Z" fill="#fff" opacity=".05"/>
+                <g data-hit="bat">
+                  <rect x="100" y="176" width="120" height="210" rx="18" fill="#C8FF2E" fill-opacity=".06" stroke="#C8FF2E" stroke-opacity=".42" stroke-width="2" stroke-dasharray="7 6"/>
+                  <rect x="140" y="167" width="40" height="8" rx="3" fill="#C8FF2E" fill-opacity=".4"/>
+                  <path d="M166 250L144 286H160L154 314L178 274H162Z" fill="#C8FF2E" fill-opacity=".5"/>
+                </g>
+                <g data-hit="cam">
+                  <rect x="78" y="36" width="98" height="98" rx="28" fill="#1B2240" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+                  <g fill="#0A0F1F" stroke="#3A4466" stroke-width="4"><circle cx="106" cy="64" r="17"/><circle cx="106" cy="106" r="17"/><circle cx="148" cy="85" r="17"/></g>
+                  <g fill="#1D2A66"><circle cx="106" cy="64" r="7"/><circle cx="106" cy="106" r="7"/><circle cx="148" cy="85" r="7"/></g>
+                  <g fill="#fff" opacity=".5"><circle cx="103" cy="61" r="2.2"/><circle cx="103" cy="103" r="2.2"/><circle cx="145" cy="82" r="2.2"/></g>
+                  <circle cx="150" cy="51" r="5" fill="#FFE9A8" opacity=".85"/>
+                  <circle cx="150" cy="119" r="2.5" fill="#3A4466"/>
+                </g>
+                <g data-hit="port"><rect x="138" y="493" width="44" height="10" rx="5" fill="#0A0F1F" stroke="#3A4466" stroke-width="2"/></g>
+                <g data-hit="water" fill="#fff" fill-opacity=".88">
+                  <path transform="translate(290 372) scale(1.25)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(274 410) scale(.7)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(298 418) scale(.5)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                </g>
+                <g class="hl" data-p="bat"><rect x="100" y="176" width="120" height="210" rx="18" fill="#C8FF2E" fill-opacity=".22" stroke="#C8FF2E" stroke-width="4"/><rect x="140" y="167" width="40" height="8" rx="3" fill="#C8FF2E"/></g>
+                <g class="hl" data-p="cam"><rect x="75" y="33" width="104" height="104" rx="30" fill="#C8FF2E" fill-opacity=".18" stroke="#C8FF2E" stroke-width="4"/></g>
+                <g class="hl" data-p="port"><rect x="130" y="486" width="60" height="24" rx="12" fill="#C8FF2E" fill-opacity=".3" stroke="#C8FF2E" stroke-width="3"/></g>
+                <g class="hl" data-p="btn" fill="#C8FF2E"><rect x="53" y="136" width="10" height="64" rx="4"/><rect x="257" y="116" width="10" height="38" rx="4"/><rect x="257" y="158" width="10" height="38" rx="4"/></g>
+                <g class="hl" data-p="water" fill="#C8FF2E">
+                  <path transform="translate(290 372) scale(1.25)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(274 410) scale(.7)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                  <path transform="translate(298 418) scale(.5)" d="M0-16C5-8 10-2 10 4A10 10 0 0 1-10 4C-10-2-5-8 0-16Z"/>
+                </g>
+              </svg>
+              <button type="button" class="hs" data-hs="cam" data-l="Камера" tabindex="-1" aria-hidden="true" style="left:39.7%;top:16.3%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="bat" data-l="Аккумулятор" tabindex="-1" aria-hidden="true" style="left:50%;top:54%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="btn" data-l="Кнопки" tabindex="-1" aria-hidden="true" style="left:17%;top:32.3%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+              <button type="button" class="hs" data-hs="water" data-l="Попала влага" tabindex="-1" aria-hidden="true" style="left:89.4%;top:74.6%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></i></button>
+            </div>
+          </div>
+        </div>
+        <p class="p-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10m0-1a1.5 1.5 0 0 1 3 0v2m0-1a1.5 1.5 0 0 1 3 0v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.6-2.2L4 15.5a1.6 1.6 0 0 1 2.4-2.1L9 15"/></svg>Нажимайте на точки или детали, переворачивайте телефон</p>
+      </div>
+
+      <div class="tile p-info rv" id="pInfo">
+        <div class="pi-body" id="pBody">
+          <div class="pi-top">
+            <span class="pi-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11l2 2 4-4"/></svg></span>
+            <div><small>Подсказка</small><h3>Что беспокоит?</h3></div>
+          </div>
+          <p class="pi-lead">Отметьте на схеме всё, что сбоит. Здесь появятся типичные симптомы и подходящая услуга.</p>
+          <ol class="pi-steps">
+            <li>Нажмите на деталь — спереди или сзади</li>
+            <li>Сверьтесь с симптомами</li>
+            <li>Перенесите отмеченное в заявку</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="tile p-sum rv">
+        <div class="ps-head"><h3>Отмечено</h3><span class="ps-count" id="pCount">0 из 7</span></div>
+        <div class="pchips" id="pChips" role="group" aria-label="Детали телефона">
+          <button type="button" class="pc" data-pc="screen" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M14 6l-2.5 4 2 1.5-3 4.5"/></svg>Экран</button>
+          <button type="button" class="pc" data-pc="bat" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M22 10.5v3M7 10v4M11 10v4"/></svg>Аккумулятор</button>
+          <button type="button" class="pc" data-pc="port" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v5M16 3v5M5 8h14v3a7 7 0 0 1-14 0zM12 18v3"/></svg>Разъём зарядки</button>
+          <button type="button" class="pc" data-pc="cam" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6L10 4h4l1.5 2"/></svg>Камера</button>
+          <button type="button" class="pc" data-pc="spk" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Динамик и микрофон</button>
+          <button type="button" class="pc" data-pc="btn" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2" width="11" height="20" rx="3"/><path d="M20.5 6v5M3.5 7v3M3.5 12.5v3"/></svg>Кнопки</button>
+          <button type="button" class="pc" data-pc="water" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg>Попала влага</button>
+        </div>
+        <div class="p-act">
+          <button type="button" class="btn btn-ink" id="pGo" disabled>Перенести в заявку
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <button type="button" class="btn btn-ghost" id="pReset" disabled>Сбросить</button>
+        </div>
+        <p class="p-note">Это подсказка, а не диагноз: точно скажет мастер. Диагностика у нас бесплатная.</p>
+        <p class="sr" aria-live="polite" id="pLive"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="booking" style="padding-top:0">
+  <div class="wrap">
+    <div class="bgrid">
+      <div class="tile b-side rv">
+        <span class="eyebrow" style="color:var(--lime)">Заявка</span>
+        <h2>Оставить заявку на&nbsp;ремонт</h2>
+        <p>Заполните форму — она откроет WhatsApp с готовым сообщением. Останется нажать «Отправить».</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Диагностика бесплатно</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Стоимость — после осмотра, до начала ремонта</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>ТЦ ГУМ Чынар, 1 этаж, бутик A39</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Каждый день 10:00–22:00</li>
+        </ul>
+        <a href="tel:+996707500500" class="btn btn-lime">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          +996 707 500 500</a>
+      </div>
+      <form class="tile form rv" id="form" novalidate>
+        <h3>Ваш телефон</h3>
+        <p class="sub">Поля со звёздочкой обязательны.</p>
+        <div class="fgrid">
+          <div class="fld">
+            <label for="f-name">Имя *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Как к вам обращаться" required>
+          </div>
+          <div class="fld">
+            <label for="f-model">Модель устройства *</label>
+            <input id="f-model" name="model" type="text" maxlength="60" placeholder="Например, iPhone 13" required>
+          </div>
+          <div class="fld full" id="svcFld">
+            <label for="f-svc">Что случилось *</label>
+            <select id="f-svc" name="svc" required>
+              <option value="">Выберите проблему или услугу</option>
+              <option>Бесплатная диагностика</option>
+              <option>Замена дисплея</option>
+              <option>Замена аккумулятора</option>
+              <option>Замена задней крышки</option>
+              <option>Восстановление телефона с сохранением данных</option>
+              <option>Настройка и прошивка</option>
+              <option>Продажа телефонов и аксессуаров</option>
+              <option>Другое — опишу в комментарии</option>
+            </select>
+          </div>
+          <div class="fld full">
+            <label for="f-time">Когда удобно прийти</label>
+            <select id="f-time" name="time">
+              <option value="">Не важно</option>
+              <option>Сегодня</option>
+              <option>Завтра</option>
+              <option>В ближайшие дни</option>
+              <option>Утром, 10:00–13:00</option>
+              <option>Днём, 13:00–18:00</option>
+              <option>Вечером, 18:00–22:00</option>
+            </select>
+          </div>
+          <div class="fld full">
+            <label for="f-com">Комментарий</label>
+            <textarea id="f-com" name="comment" maxlength="600" placeholder="Что произошло: упал, попала вода, не заряжается…"></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-blue">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.930-4.66-4.11-.13-.18-1.11-1.48-1.11-2.82s.7-2 .95-2.27c.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.930 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.65-.17 1.33z"/></svg>
+          Отправить заявку в WhatsApp</button>
+        <p class="note">Откроется WhatsApp с вашим сообщением. Мы ничего не сохраняем на сайте.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="fgrid2">
+      <div class="rv">
+        <span class="eyebrow">Вопросы</span>
+        <h2>Частые вопросы</h2>
+        <p style="color:var(--muted);margin-top:14px">Не нашли ответ? Напишите в&nbsp;WhatsApp — подскажем.</p>
+      </div>
+      <div style="display:grid;gap:10px">
+        <details class="rv">
+          <summary>Сколько стоит диагностика?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+          <p>Диагностика бесплатная. Мастер проверит телефон и расскажет, что с ним и что можно сделать.</p>
+        </details>
+        <details class="rv">
+          <summary>Сколько стоит ремонт?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+          <p>Зависит от модели и поломки. Точную стоимость мастер назовёт после диагностики, до начала ремонта. Предварительно можно уточнить в WhatsApp — укажите модель телефона.</p>
+        </details>
+        <details class="rv">
+          <summary>Сколько времени займёт ремонт?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+          <p>Срок зависит от вида работ и наличия запчасти — его уточнит мастер после осмотра телефона.</p>
+        </details>
+        <details class="rv">
+          <summary>Сохранятся ли мои фото и контакты?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+          <p>У нас есть отдельная услуга — восстановление телефона с сохранением данных. Перед ремонтом расскажите мастеру, что для вас важно, — он объяснит, как будет проходить работа.</p>
+        </details>
+        <details class="rv">
+          <summary>Как найти вас в ГУМ Чынар?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></i></summary>
+          <p>ТЦ ГУМ Чынар, просп. Чуй, 302. Поднимайтесь не нужно — мы на 1 этаже, бутик A39. Если не можете найти, позвоните: +996 707 500 500.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contacts" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><span class="eyebrow">Контакты</span><h2>Как нас найти</h2></div>
+      <p>Каждый день с 10:00 до 22:00. Ориентир — бутик A39 на&nbsp;первом этаже ГУМ Чынар.</p>
+    </div>
+    <div class="cgrid">
+      <div class="tile c-find rv">
+        <h3>Маршрут до бутика</h3>
+        <ol class="route">
+          <li><b>1</b><span>ТЦ ГУМ Чынар<small>просп. Чуй, 302</small></span></li>
+          <li><b>2</b><span>1 этаж<small>подниматься не нужно</small></span></li>
+          <li class="goal"><b>A39</b><span>Бутик Реммобайл<small>здесь чиним телефоны</small></span></li>
+        </ol>
+        <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=42.874754,74.614381" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+          Построить маршрут</a>
+      </div>
+      <div class="tile c-info rv">
+        <h3>Связаться</h3>
+        <div class="c-row"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span><span><small>Адрес</small><span>просп. Чуй, 302, ТЦ ГУМ Чынар, 1 этаж, бутик A39</span></span></div>
+        <a class="c-row" href="tel:+996707500500"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small>Телефон</small><span>+996 707 500 500</span></span></a>
+        <a class="c-row" href="https://wa.me/996707500500" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 1.67c4.55 0 8.24 3.69 8.24 8.24s-3.69 8.24-8.24 8.24c-1.5 0-2.97-.4-4.25-1.17l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.55 3.7-8.24 8.3-8.24z"/></svg></span><span><small>WhatsApp</small><span>Написать в WhatsApp</span></span></a>
+        <a class="c-row" href="https://www.instagram.com/remmobile.kg/" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span><span><small>Instagram · 138K подписчиков</small><span>@remmobile.kg</span></span></a>
+      </div>
+      <div class="tile hours rv">
+        <h3>Часы работы</h3>
+        <table id="hoursT">
+          <tbody>
+            <tr><td>Понедельник</td><td>10:00–22:00</td></tr>
+            <tr><td>Вторник</td><td>10:00–22:00</td></tr>
+            <tr><td>Среда</td><td>10:00–22:00</td></tr>
+            <tr><td>Четверг</td><td>10:00–22:00</td></tr>
+            <tr><td>Пятница</td><td>10:00–22:00</td></tr>
+            <tr><td>Суббота</td><td>10:00–22:00</td></tr>
+            <tr><td>Воскресенье</td><td>10:00–22:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tile map rv">
+        <iframe src="https://maps.google.com/maps?q=42.874754,74.614381&amp;z=16&amp;hl=ru&amp;output=embed" loading="lazy" title="Реммобайл на карте: ТЦ ГУМ Чынар" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&amp;query=42.874754,74.614381" target="_blank" rel="noopener">Построить маршрут</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div>
+      <a href="#top" class="logo" aria-label="Реммобайл — наверх">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="#2346FF"/><rect x="20" y="10" width="24" height="44" rx="7" fill="none" stroke="#C8FF2E" stroke-width="4"/><path d="M34 21l-6 11h8l-6 11" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><b>Реммобайл</b><small>Ремонт телефонов в Бишкеке</small></span>
+      </a>
+      <p style="margin-top:14px;max-width:340px">Бесплатная диагностика, замена дисплея, аккумулятора и задней крышки. ТЦ ГУМ Чынар, 1 этаж, бутик A39.</p>
+    </div>
+    <div>
+      <p style="color:#fff;font-weight:600;margin-bottom:6px">Контакты</p>
+      <div class="f-links" style="flex-direction:column;gap:0">
+        <a href="tel:+996707500500">+996 707 500 500</a>
+        <a href="https://wa.me/996707500500" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/remmobile.kg/" target="_blank" rel="noopener">Instagram @remmobile.kg</a>
+      </div>
+    </div>
+    <div>
+      <p style="color:#fff;font-weight:600;margin-bottom:6px">Разделы</p>
+      <div class="f-links">
+        <a href="#services">Услуги</a><a href="#how">Как это работает</a><a href="#booking">Заявка</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="yr">2026</span> Реммобайл · Каждый день 10:00–22:00</span>
+      <span>Сайт сделал <b>Yusufix</b> · Демо-концепт · Фото: Unsplash</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/996707500500" class="waf" id="waf" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.02c-.24.68-1.42 1.3-1.95 1.35-.5.05-.97.23-3.27-.68-2.77-1.09-4.52-3.93-4.66-4.11-.13-.18-1.11-1.48-1.11-2.82s.7-2 .95-2.27c.25-.27.54-.34.72-.34h.52c.17 0 .39-.06.61.47.24.55.79 1.9.86 2.04.07.14.11.3.02.48-.09.18-.14.29-.27.45-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.11.59-.07.16-.18.68-.79.86-1.07.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.65-.17 1.33z"/></svg>
+</a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+
+  // burger
+  var hdr = $("#hdr"), burger = $("#burger");
+  burger.addEventListener("click", function(){
+    var o = hdr.classList.toggle("menu-open");
+    burger.setAttribute("aria-expanded", o);
+    burger.setAttribute("aria-label", o ? "Закрыть меню" : "Открыть меню");
+  });
+  $$("#mnav a").forEach(function(a){ a.addEventListener("click", function(){ hdr.classList.remove("menu-open"); burger.setAttribute("aria-expanded","false"); }); });
+
+  // hero entrance
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ document.documentElement.classList.add("loaded"); }); });
+
+  // hours / status
+  var H = [[600,1320],[600,1320],[600,1320],[600,1320],[600,1320],[600,1320],[600,1320]];
+  var DAYS_ACC = ["в понедельник","во вторник","в среду","в четверг","в пятницу","в субботу","в воскресенье"];
+  function nowBishkek(){
+    var p = new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Bishkek",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());
+    var g = function(t){ return p.find(function(x){return x.type===t}).value; };
+    return {d:["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].indexOf(g("weekday")), m:+g("hour")*60 + +g("minute")};
+  }
+  function fmt(m){ var h=Math.floor(m/60), mm=m%60; return (h<10?"0":"")+h+":"+(mm<10?"0":"")+mm; }
+  function updStatus(){
+    var n = nowBishkek(), st = $("#status"), tx = $("#statusTxt"), t = H[n.d];
+    if (t && n.m>=t[0] && n.m<t[1]) { st.className="status open"; tx.textContent = "Сейчас открыто · до " + fmt(t[1]); }
+    else {
+      st.className = "status closed";
+      if (t && n.m < t[0]) tx.textContent = "Сейчас закрыто · откроемся сегодня в " + fmt(t[0]);
+      else {
+        for (var i=1;i<=7;i++){ var d=(n.d+i)%7; if (H[d]) { tx.textContent = "Сейчас закрыто · откроемся " + (i===1?"завтра":DAYS_ACC[d]) + " в " + fmt(H[d][0]); break; } }
+      }
+    }
+    $$("#hoursT tr").forEach(function(r,i){ r.classList.toggle("today", i===n.d); });
+  }
+  updStatus(); setInterval(updStatus, 60000);
+  $("#daysNum").setAttribute("data-to", H.filter(Boolean).length);
+
+  // phone diagnostic animation
+  var checks = $$("#checks li"), ring = $("#ringFg"), rt = $("#ringTxt"), C = 226;
+  function setP(p){ ring.style.strokeDashoffset = C - C*p/100; rt.textContent = Math.round(p) + "%"; }
+  if (reduce) { checks.forEach(function(li){li.classList.add("ok")}); setP(100); }
+  else {
+    var step = 0;
+    (function cycle(){
+      if (step === 0) { checks.forEach(function(li){li.classList.remove("ok")}); setP(0); }
+      if (step > 0 && step <= checks.length) { checks[step-1].classList.add("ok"); setP(step/checks.length*100); }
+      step = step > checks.length + 1 ? 0 : step + 1;
+      setTimeout(cycle, step === 1 ? 900 : (step > checks.length + 1 ? 2600 : 850));
+    })();
+  }
+
+  // tilt following pointer
+  var tilt = $("#tilt"), tp = $(".t-phone");
+  if (!reduce && window.matchMedia("(hover:hover)").matches) {
+    tp.addEventListener("pointermove", function(e){
+      var r = tp.getBoundingClientRect(), x = (e.clientX - r.left)/r.width - .5, y = (e.clientY - r.top)/r.height - .5;
+      tilt.style.transform = "rotateY(" + (x*22) + "deg) rotateX(" + (-y*18) + "deg)";
+    });
+    tp.addEventListener("pointerleave", function(){ tilt.style.transform = ""; });
+  }
+
+  // counters
+  function count(el){
+    var to = parseFloat(el.getAttribute("data-to")), dec = +(el.getAttribute("data-dec")||0);
+    if (reduce) { el.textContent = to.toFixed(dec).replace(".",","); return; }
+    var t0 = null, dur = 1400;
+    function f(ts){ if(!t0) t0 = ts; var p = Math.min((ts-t0)/dur,1), e = 1-Math.pow(1-p,3);
+      el.textContent = (to*e).toFixed(dec).replace(".",","); if (p<1) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  }
+
+  // reveal
+  var rvs = $$(".rv, .step");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        var el = e.target, sib = el.parentNode ? $$(":scope > .rv", el.parentNode) : [];
+        var idx = Math.max(0, sib.indexOf(el));
+        el.style.transitionDelay = (Math.min(idx,5)*70) + "ms";
+        el.classList.add("in");
+        setTimeout(function(){ el.style.transitionDelay = ""; }, 1200);
+        $$("[data-to]", el).forEach(count);
+        io.unobserve(el);
+      });
+    }, {threshold:.14, rootMargin:"0px 0px -40px 0px"});
+    rvs.forEach(function(el){ io.observe(el); });
+  } else { rvs.forEach(function(el){ el.classList.add("in"); $$("[data-to]", el).forEach(count); }); }
+
+  // service buttons -> form
+  var sel = $("#f-svc");
+  $$("[data-svc]").forEach(function(b){
+    b.addEventListener("click", function(){
+      sel.value = b.getAttribute("data-svc");
+      $("#booking").scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"start"});
+      var fld = $("#svcFld"); fld.classList.remove("flash"); void fld.offsetWidth; fld.classList.add("flash");
+      setTimeout(function(){ $("#f-name").focus({preventScroll:true}); }, 700);
+    });
+  });
+
+  // form -> WhatsApp
+  var form = $("#form");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var bad = null;
+    ["#f-name","#f-model","#f-svc"].forEach(function(s){ var el=$(s); var ok = el.value.trim()!==""; el.style.borderColor = ok ? "" : "#E5484D"; if(!ok && !bad) bad = el; });
+    if (bad) { bad.focus(); return; }
+    var f = new FormData(form);
+    var lines = [
+      "Здравствуйте! Хочу оставить заявку на ремонт (Реммобайл).",
+      "Имя: " + (f.get("name")||"").trim(),
+      "Устройство: " + (f.get("model")||"").trim(),
+      "Проблема: " + f.get("svc"),
+      f.get("time") ? "Когда удобно: " + f.get("time") : "",
+      (f.get("comment")||"").trim() ? "Комментарий: " + (f.get("comment")||"").trim() : ""
+    ].filter(Boolean);
+    window.open("https://wa.me/996707500500?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+  });
+  $$("#form input, #form select").forEach(function(el){ el.addEventListener("input", function(){ el.style.borderColor = ""; }); });
+
+  // floating WA hidden near form
+  var waf = $("#waf");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function(es){ es.forEach(function(e){ waf.classList.toggle("hide", e.isIntersecting); }); }, {threshold:.15}).observe($("#booking"));
+  }
+
+  $("#yr").textContent = new Date().getFullYear();
+})();
+</script>
+<script>
+/* "Где болит у телефона?" — interactive pain map */
+(function(){
+  var root = document.getElementById("pain"); if (!root) return;
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var $ = function(s,c){return (c||document).querySelector(s)};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  var DIAG = "Бесплатная диагностика";
+  var P = {
+    screen:{n:"Экран", l:"экран", side:"f", svc:"Замена дисплея",
+      s:["Трещины, сколы, полосы или пятна на изображении","Сенсор не реагирует или «нажимает» сам","Экран чёрный, а телефон при этом звонит и вибрирует"],
+      tip:"Если стекло осыпается, заклейте его прозрачным скотчем, чтобы не порезаться, и не давите на трещины."},
+    bat:{n:"Аккумулятор", l:"аккумулятор", side:"b", svc:"Замена аккумулятора",
+      s:["Садится к обеду, хотя раньше хватало на день","Выключается на холоде или при 20–30% заряда","Вздулся: крышка или экран начали отходить"],
+      tip:"Если аккумулятор вздулся, лучше не заряжать телефон и принести его как есть."},
+    port:{n:"Разъём зарядки", l:"разъём зарядки", side:"f", svc:DIAG,
+      s:["Не заряжается или только под углом","Кабель болтается или сам выпадает","Компьютер не видит телефон по проводу"],
+      tip:"Часто причина — пыль и ворс в разъёме. Не чистите его иголкой: легко повредить контакты. Бывает, что виноват кабель или аккумулятор — мастер проверит."},
+    cam:{n:"Камера", l:"камера", side:"b", svc:DIAG,
+      s:["Фото размытые, камера не фокусируется","Трещина на стекле камеры, пятна на снимках","В приложении «Камера» чёрный экран или картинка дрожит"],
+      tip:"Протрите стекло камеры мягкой тканью. Не помогло — скорее всего, дело внутри."},
+    spk:{n:"Динамик и микрофон", l:"динамик/микрофон", side:"f", svc:DIAG,
+      s:["Собеседник вас плохо слышит","Звук тихий, хрипит или пропадает в разговоре","В голосовых сообщениях шум и треск"],
+      tip:"Проверьте, не закрывают ли отверстия чехол или плёнка, и не подключены ли Bluetooth-наушники."},
+    btn:{n:"Кнопки", l:"кнопки", side:"fb", svc:DIAG,
+      s:["Кнопка запала, залипает или не нажимается","Громкость или питание срабатывают через раз","Телефон сам блокируется или делает скриншоты"],
+      tip:"Иногда кнопки «тугие» из-за чехла — снимите его и попробуйте ещё раз."},
+    water:{n:"Попала влага", l:"попала влага", side:"fb", svc:DIAG,
+      s:["Уронили в воду, попали под дождь или пролили напиток","После этого глючит, запотела камера, пропал звук","Не включается или не заряжается"],
+      tip:"Выключите телефон и не заряжайте его. Не сушите феном и не кладите в рис — лучше скорее показать мастеру. Если важны фото и контакты, скажите об этом: есть восстановление с сохранением данных."}
+  };
+  var ORDER = ["screen","bat","port","cam","spk","btn","water"];
+  var sel = [];
+  var card = $("#pCard"), bf = $("#pFront"), bb = $("#pBack"), info = $("#pInfo"), body = $("#pBody");
+  var cnt = $("#pCount"), go = $("#pGo"), rs = $("#pReset"), live = $("#pLive");
+
+  function isBack(){ return card.classList.contains("flip"); }
+  function setSide(back){
+    card.classList.toggle("flip", back);
+    bf.setAttribute("aria-pressed", String(!back));
+    bb.setAttribute("aria-pressed", String(back));
+  }
+  bf.addEventListener("click", function(){ setSide(false); });
+  bb.addEventListener("click", function(){ setSide(true); });
+
+  function restart(el, cls){ el.classList.remove(cls); void el.getBoundingClientRect(); el.classList.add(cls); }
+
+  function el(tag, cls, txt){ var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+
+  function showPart(id){
+    var p = P[id];
+    var b = el("div", "pi-body"); b.id = "pBody";
+    var top = el("div", "pi-top"), ico = el("span", "pi-ico");
+    var src = $('[data-pc="' + id + '"] svg', root); if (src) ico.appendChild(src.cloneNode(true));
+    var t = el("div"); t.appendChild(el("small", null, "Обычно так болит")); t.appendChild(el("h3", null, p.n));
+    top.appendChild(ico); top.appendChild(t); b.appendChild(top);
+    var ul = el("ul", "pi-list"); p.s.forEach(function(x){ ul.appendChild(el("li", null, x)); }); b.appendChild(ul);
+    var tip = el("p", "pi-tip");
+    tip.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>';
+    tip.appendChild(el("span", null, p.tip)); b.appendChild(tip);
+    var sv = el("div", "pi-svc"); sv.appendChild(el("span", null, "Подходящая услуга:")); sv.appendChild(el("span", "tag tag-blue", p.svc)); b.appendChild(sv);
+    swapBody(b);
+  }
+  var defaultBody = body.cloneNode(true);
+  function swapBody(b){
+    var cur = $("#pBody"); cur.parentNode.replaceChild(b, cur);
+    if (!reduce) restart(info, "swap");
+  }
+
+  function render(){
+    ORDER.forEach(function(id){
+      var on = sel.indexOf(id) > -1;
+      $$('[data-hs="' + id + '"]', root).forEach(function(h){ h.classList.toggle("on", on); });
+      $$('.hl[data-p="' + id + '"]', root).forEach(function(h){ h.classList.toggle("on", on); });
+      $$('[data-pc="' + id + '"]', root).forEach(function(c){ c.setAttribute("aria-pressed", String(on)); });
+    });
+    cnt.textContent = sel.length + " из " + ORDER.length;
+    go.disabled = rs.disabled = sel.length === 0;
+  }
+
+  function names(){ return sel.map(function(id){ return P[id].l; }).join(", "); }
+
+  function toggle(id, fromStage){
+    var i = sel.indexOf(id), on = i < 0;
+    if (on) sel.push(id); else sel.splice(i, 1);
+    if (on && !fromStage) {
+      var s = P[id].side;
+      if (s === "b" && !isBack()) setSide(true);
+      if (s === "f" && isBack()) setSide(false);
+    }
+    render();
+    if (on) showPart(id);
+    else if (sel.length) showPart(sel[sel.length - 1]);
+    else swapBody(defaultBody.cloneNode(true));
+    if (!reduce) {
+      $$('[data-hs="' + id + '"]', root).forEach(function(h){ restart(h, "pop"); });
+      $$('[data-pc="' + id + '"]', root).forEach(function(c){ restart(c, "pop"); });
+    }
+    live.textContent = P[id].n + (on ? " — отмечено. " : " — снято. ") + (sel.length ? "Отмечено: " + names() + "." : "Ничего не отмечено.");
+  }
+
+  $$("[data-hs]", root).forEach(function(h){ h.addEventListener("click", function(){ toggle(h.getAttribute("data-hs"), true); }); });
+  $$("[data-hit]", root).forEach(function(g){ g.addEventListener("click", function(){ toggle(g.getAttribute("data-hit"), true); }); });
+  $$("[data-pc]", root).forEach(function(c){ c.addEventListener("click", function(){ toggle(c.getAttribute("data-pc"), false); }); });
+
+  rs.addEventListener("click", function(){
+    sel = []; render(); swapBody(defaultBody.cloneNode(true));
+    live.textContent = "Отметки сброшены."; bf.focus();
+  });
+
+  go.addEventListener("click", function(){
+    if (!sel.length) return;
+    var svcs = sel.map(function(id){ return P[id].svc; }).filter(function(v, i, a){ return a.indexOf(v) === i; });
+    var svc = svcs.length === 1 ? svcs[0] : DIAG;
+    var s = $("#f-svc"); if (s) s.value = svc;
+    var com = $("#f-com"), mark = "Где болит (отметил на схеме): ";
+    if (com) {
+      var rest = com.value.split("\n").filter(function(l){ return l.indexOf(mark) !== 0; }).join("\n").trim();
+      var line = mark + names() + ".";
+      com.value = (line + (rest ? "\n" + rest : "")).slice(0, +(com.getAttribute("maxlength") || 600));
+    }
+    $("#booking").scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"});
+    var fld = $("#svcFld"); if (fld) { fld.classList.remove("flash"); void fld.offsetWidth; fld.classList.add("flash"); }
+    live.textContent = "Перенесено в заявку: " + names() + ". Услуга: " + svc + ".";
+    setTimeout(function(){ var n = $("#f-name"); if (n) n.focus({preventScroll: true}); }, 700);
+  });
+
+  render();
+})();
+</script>
+<script>
+/* smooth in-page anchors (JS instead of CSS scroll-behavior so programmatic scrolling stays instant) */
+document.addEventListener("click", function(e){
+  var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  var id = a.getAttribute("href");
+  if (id.length < 2) return;
+  var t = document.getElementById(decodeURIComponent(id.slice(1)));
+  if (!t) return;
+  e.preventDefault();
+  t.scrollIntoView({behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
+  if (history.pushState) history.pushState(null, "", id);
+});
+</script>
+</body>
+</html>
